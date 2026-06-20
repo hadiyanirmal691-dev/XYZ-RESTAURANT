@@ -1,0 +1,194 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<header class="navbar">
+    <div class="nav-container">
+        <div class="menu-toggle-btn" id="sidebarToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="toggle-text">MENU LIST</span>
+        </div>
+        
+        <a href="#" class="logo-nav">XYZ<span class="gold-dot">.</span></a>
+        
+        <nav class="nav-menu">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#menu" class="nav-link">Menu</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<aside class="category-sidebar" id="categorySidebar">
+    <div class="sidebar-header">
+        <h3>FOOD MENU</h3>
+        <button class="close-sidebar" id="closeSidebar">&times;</button>
+    </div>
+    <ul class="sidebar-links">
+        <li><a href="#soups-starters" onclick="toggleSidebar()">Soup & Starters</a></li>
+        <li><a href="#main-course" onclick="toggleSidebar()">Main Course</a></li>
+        <li><a href="#breads" onclick="toggleSidebar()">Roti & Breads</a></li>
+        <li><a href="#rice-biryani" onclick="toggleSidebar()">Rice & Biryani</a></li>
+        <li><a href="#thalis" onclick="toggleSidebar()">Special Thali</a></li>
+        <li><a href="#desserts" onclick="toggleSidebar()">Mithai & Desserts</a></li>
+        <li><a href="#soft-drinks" onclick="toggleSidebar()">Soft Drinks</a></li>
+    </ul>
+</aside>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<section id="home" class="hero-section">
+    <div class="hero-center-branding">
+        <h1 class="main-logo-text">XYZ</h1>
+        <div class="restaurant-tag">5-STAR RESTAURANT</div>
+        <p class="hero-subtext">Welcome To Premium Dining</p>
+    </div>
+</section>
+
+<section id="menu" class="menu-section">
+    <div class="container">
+        
+        <div class="category-block" id="soups-starters">
+            <h2 class="category-title">SOUP & STARTERS</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Tomato Basil Shorba', '?295', 'https://images.unsplash.com/photo-1547592165-e1d17fed6005?w=500', 'Tamatar ka garam soup tulsi ke swaad ke saath.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1547592165-e1d17fed6005?w=500');"></div>
+                    <div class="menu-card-body"><h3>TOMATO BASIL SHORBA ??</h3><span class="price">?295</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Sweet Corn Soup', '?295', 'https://images.unsplash.com/photo-1607532941433-304659e8198a?w=500', 'Makai aur taazi sabziyon se bana cream soup.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1607532941433-304659e8198a?w=500');"></div>
+                    <div class="menu-card-body"><h3>SWEET CORN SOUP ??</h3><span class="price">?295</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Hot & Sour Soup', '?295', 'https://images.unsplash.com/photo-1541832676-9b763b0239ab?w=500', 'Thoda teekha aur chatpata sabziyon ka soup.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1541832676-9b763b0239ab?w=500');"></div>
+                    <div class="menu-card-body"><h3>HOT & SOUR SOUP ??</h3><span class="price">?295</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Paneer Tikka Classic', '?445', 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500', 'Tandoor me paka hua masaledar paneer tikka.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500');"></div>
+                    <div class="menu-card-body"><h3>PANEER TIKKA CLASSIC ??</h3><span class="price">?445</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Hara Bhara Kebab', '?395', 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500', 'Palak aur hare matar se bane fried kebab.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500');"></div>
+                    <div class="menu-card-body"><h3>HARA BHARA KEBAB ??</h3><span class="price">?395</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="main-course">
+            <h2 class="category-title">MAIN COURSE</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Paneer Butter Masala', '?495', 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500', 'Creamy tamatar aur butter ki gravy me paka paneer.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500');"></div>
+                    <div class="menu-card-body"><h3>PANEER BUTTER MASALA ??</h3><span class="price">?495</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Kadai Paneer Royal', '?495', 'https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500', 'Shimla mirch aur kadai masale ke saath paka paneer.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500');"></div>
+                    <div class="menu-card-body"><h3>KADAI PANEER ROYAL ??</h3><span class="price">?495</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Dal Bukhara Special', '?425', 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500', 'Tandoor par dheemi aanch par pakai gayi kali dal.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500');"></div>
+                    <div class="menu-card-body"><h3>DAL BUKHARA SPECIAL ??</h3><span class="price">?425</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Dal Tadka Awadh', '?345', 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500', 'Lehsan aur khari lal mirch ke tadke wali peeli dal.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500');"></div>
+                    <div class="menu-card-body"><h3>DAL TADKA AWADH ??</h3><span class="price">?345</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="breads">
+            <h2 class="category-title">ROTI & BREADS</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Tandoori Roti Plain', '?45', 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500', 'Tandoor me pakai gayi sadhi gehu ki roti.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500');"></div>
+                    <div class="menu-card-body"><h3>TANDOORI ROTI PLAIN ??</h3><span class="price">?45</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Tandoori Roti Butter', '?55', 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500', 'Butter ke saath tandoori gehu ki roti.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500');"></div>
+                    <div class="menu-card-body"><h3>TANDOORI ROTI BUTTER ??</h3><span class="price">?55</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Butter Naan', '?85', 'https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500', 'Tandoor me paka hua soft aur layered butter naan.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500');"></div>
+                    <div class="menu-card-body"><h3>BUTTER NAAN ??</h3><span class="price">?85</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="rice-biryani">
+            <h2 class="category-title">RICE & BIRYANI</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Jeera Rice', '?225', 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500', 'Jeera aur ghee ke saath bane basmati chawal.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500');"></div>
+                    <div class="menu-card-body"><h3>JEERA RICE ??</h3><span class="price">?225</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Hyderabadi Dum Biryani', '?425', 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500', 'Dheemi aanch par pakayi gayi masaledar paneer biryani.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500');"></div>
+                    <div class="menu-card-body"><h3>HYDERABADI BIRYANI ??</h3><span class="price">?425</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="thalis">
+            <h2 class="category-title">SPECIAL THALI</h2>
+            <div class="menu-grid">
+                <div class="menu-card thali-card" onclick="openDishModal('Maharaja Thali', '?645', 'https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?w=500', 'Paneer Sabzi, Dal Bukhara, Mixed Veg, Rice, 2 Butter Naan, Raita, aur Gulab Jamun.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?w=500');"></div>
+                    <div class="menu-card-body"><h3>MAHARAJA THALI ??</h3><span class="price">?645</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="desserts">
+            <h2 class="category-title">MITHAI & DESSERTS</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Shahi Gulab Jamun', '?175', 'https://images.unsplash.com/photo-1589119908995-c6800ffca5d9?w=500', 'Chasni me doobe huye naram aur garam gulab jamun.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1589119908995-c6800ffca5d9?w=500');"></div>
+                    <div class="menu-card-body"><h3>SHAHI GULAB JAMUN ??</h3><span class="price">?175</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Royal Rasmalai', '?195', 'https://images.unsplash.com/photo-1589119908995-c6800ffca5d9?w=500', 'Kesar ke doodh me doobi hui rasmalai.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1589119908995-c6800ffca5d9?w=500');"></div>
+                    <div class="menu-card-body"><h3>ROYAL RASMALAI ??</h3><span class="price">?195</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-block" id="soft-drinks">
+            <h2 class="category-title">SOFT DRINKS</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openDishModal('Royal Saffron Lassi', '?195', 'https://images.unsplash.com/photo-1546173159-315724a31696?w=500', 'Kesar ke swaad wali ghadhi meethi lassi.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1546173159-315724a31696?w=500');"></div>
+                    <div class="menu-card-body"><h3>ROYAL SAFFRON LASSI ??</h3><span class="price">?195</span></div>
+                </div>
+                <div class="menu-card" onclick="openDishModal('Virgin Mint Mojito', '?195', 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500', 'Pudina, nimbu aur soda se bana thanda drink.')">
+                    <div class="menu-card-img" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500');"></div>
+                    <div class="menu-card-body"><h3>VIRGIN MINT MOJITO ??</h3><span class="price">?195</span></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="dish-modal-overlay" id="dishModal">
+    <div class="dish-modal-card">
+        <button class="close-modal-btn" onclick="closeDishModal()">&times;</button>
+        <div class="modal-hero-img" id="modalImg"></div>
+        <div class="modal-content-area">
+            <h2 id="modalName">Dish Name</h2>
+            <div class="modal-price" id="modalPrice">?00</div>
+            <div class="modal-divider"></div>
+            <h3>Dish Details</h3>
+            <p id="modalDesc" class="modal-description">Details show up here...</p>
+        </div>
+    </div>
+</div>
+
+<footer id="contact" class="footer-section">
+    <div class="container footer-grid">
+        <div class="footer-info">
+            <h3>XYZ RESTAURANT</h3>
+            <p>Experience Premium Luxury Dining.</p>
+        </div>
+    </div>
+</footer>
